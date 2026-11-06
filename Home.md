@@ -3,6 +3,8 @@
 era バリアント「[erablue_resort](https://github.com/erablue-resort/erablue_resort)」の
 **本体の更新 → 追加画像（顔グラ）の取得 → ゲームフォルダへの同期** を、ボタン一つで行う Windows 用アプリです。
 
+![メイン画面](https://raw.githubusercontent.com/wiki/BluishCat/erablue-resort-sync/images/main.png)
+
 > [!NOTE]
 > 非公式ツールです。erablue_resort の開発チームとは関係ありません。
 > 不具合や要望は [Issues](https://github.com/BluishCat/erablue-resort-sync/issues) へお願いします（本体側には問い合わせないでください）。
